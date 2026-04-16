@@ -1,0 +1,26 @@
+{
+    "1001": {
+        "name": "Mahmoud",
+        "password": "1234",
+        "balance": 1400.0,
+        "transactions": [
+            "Deposited 2000.0",
+            "Withdraw 100.0",
+            "Transferred 500.0 to 1002"
+        ]
+    },
+    "1000": {
+        "name": "issa",
+        "password": "135421",
+        "balance": 0,
+        "transactions": []
+    },
+    "1002": {
+        "name": "hassan",
+        "password": "123456",
+        "balance": 500.0,
+        "transactions": [
+            "Received 500.0 to 1001"
+        ]
+    }
+}
